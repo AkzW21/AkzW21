@@ -23,17 +23,17 @@ I enjoy exploring different layers of software development, from low-level syste
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,ts,js,v,python,html,css" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=rust,ts,js,c,v,python,html,css" alt="Programming languages" />
 </p>
 
 ### Frameworks & Runtime
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,electron,tailwind" alt="Frameworks and runtime" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,electron,tailwind,tauri" alt="Frameworks and runtime" />
 </p>
 
 ### Development Environment & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=apple,vscode,git,github,linux,bash,npm,pnpm,unreal" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=apple,vscode,clion,webstorm,git,github,bash,npm,pnpm,unreal" alt="Development tools" />
 </p>
